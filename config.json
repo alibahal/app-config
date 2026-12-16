@@ -4,14 +4,14 @@
 
   "environments": {
     "production": {
-      "primaryUrl": "https://api.peyvandgah.com",
+      "primaryUrl": "https://api.nelone.ir",
       "fallbackUrls": [
-        "https://backup-api.peyvandgah.com"
+        "https://api.nelone.ir"
       ],
       "signalRHubUrl": "/messageHub"
     },
     "staging": {
-      "primaryUrl": "https://staging-api.peyvandgah.com",
+      "primaryUrl": "https://staging-api.nelone.ir",
       "fallbackUrls": [],
       "signalRHubUrl": "/messageHub"
     },
@@ -26,11 +26,11 @@
   },
 
   "api": {
-    "primaryUrl": "https://api.peyvandgah.com",
+    "primaryUrl": "https://api.nelone.ir",
     "fallbackUrls": [
-      "https://backup-api.peyvandgah.com"
+      "https://backup-api.nelone.ir"
     ],
-    "stagingUrl": "https://staging-api.peyvandgah.com",
+    "stagingUrl": "https://staging-api.nelone.ir",
     "signalRHubUrl": "/messageHub"
   },
 
@@ -39,11 +39,12 @@
     "latestAppVersion": "1.0.0",
     "forceUpdate": false,
     "updateUrl": {
+      "web": "https://api.nelone.ir",
       "android": "https://play.google.com/store/apps/details?id=com.frg.nelone",
       "ios": "https://apps.apple.com/app/id123456789",
       "cafeBazaar": "https://cafebazaar.ir/app/com.frg.nelone",
       "myket": "https://myket.ir/app/com.frg.nelone",
-      "directApk": "https://dl.peyvandgah.com/nelone.apk"
+      "directApk": "https://nelone.ir/downloads/nelone.apk"
     }
   },
 

@@ -4,14 +4,14 @@
 
   "environments": {
     "production": {
-      "primaryUrl": "https://api.nelone.ir",
+      "primaryUrl": "https://app.nelone.ir",
       "fallbackUrls": [
-        "https://api.nelone.ir"
+        "https://app.nelone.ir"
       ],
       "signalRHubUrl": "/messageHub"
     },
     "staging": {
-      "primaryUrl": "https://staging-api.nelone.ir",
+      "primaryUrl": "https://staging-app.nelone.ir",
       "fallbackUrls": [],
       "signalRHubUrl": "/messageHub"
     },
@@ -26,11 +26,11 @@
   },
 
   "api": {
-    "primaryUrl": "https://api.nelone.ir",
+    "primaryUrl": "https://app.nelone.ir",
     "fallbackUrls": [
-      "https://backup-api.nelone.ir"
+      "https://backup-app.nelone.ir"
     ],
-    "stagingUrl": "https://staging-api.nelone.ir",
+    "stagingUrl": "https://staging-app.nelone.ir",
     "signalRHubUrl": "/messageHub"
   },
 
@@ -39,7 +39,7 @@
     "latestAppVersion": "1.0.0",
     "forceUpdate": false,
     "updateUrl": {
-      "web": "https://api.nelone.ir",
+      "web": "https://app.nelone.ir",
       "android": "https://play.google.com/store/apps/details?id=com.frg.nelone",
       "ios": "https://apps.apple.com/app/id123456789",
       "cafeBazaar": "https://cafebazaar.ir/app/com.frg.nelone",
